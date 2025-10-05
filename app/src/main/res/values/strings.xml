@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Text Metrics</string>
+    <string name="hint_input_text">Enter your text here</string>
+    <string name="button_calculate">Calculate</string>
+    <string name="result_placeholder">Result will appear here</string>
+    <string name="toast_empty_input">Please enter some text</string>
+    <string name="result_text">Result: %1$d</string>
+    <string-array name="metric_options">
+        <item>Sentences</item>
+        <item>Words</item>
+        <item>Punctuation</item>
+        <item>Numbers</item>
+    </string-array>
+</resources>
